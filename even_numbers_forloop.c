@@ -1,5 +1,4 @@
 //Created a C program using a for loop that increments by 2 to print all even integers from 0 up to 20.
-
 #include<stdio.h>
 int main()
 {
