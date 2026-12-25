@@ -1,3 +1,5 @@
+//Created a C program that swaps the values of two integer variables (a = 10, b = 20) using arithmetic addition and subtraction without a third temporary variable, printing their values before and after swapping.
+
 #include<stdio.h>
 void main()
 {
