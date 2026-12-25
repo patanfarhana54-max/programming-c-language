@@ -1,5 +1,4 @@
 //Created a basic C program that declares integer variables for item prices (notebook and pen), computes their sum, and prints the total amount using printf().
-
 #include<stdio.h>
 int main()
 {
