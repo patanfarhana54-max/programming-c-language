@@ -1,5 +1,4 @@
 // PROGRAM THAT CALCULATE THE PRODUCT OF NUMBERS FROM 1 to 15 USING WHILE LOOP
-
 #include<stdio.h>
 int main()
 {
