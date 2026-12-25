@@ -1,5 +1,4 @@
 //Created a C program that reads two integer inputs via scanf() and uses an if-else statement with the equality operator (==) to check and print whether they are equal.
-
 #include<stdio.h>
 int main()
 {
