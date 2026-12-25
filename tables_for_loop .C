@@ -1,5 +1,4 @@
 // PROGRAM TO GENERATE THE FIVE TABLE USING FOR LOOP 
-
 #include<stdio.h>
 int main(){
     int  num,product;
