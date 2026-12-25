@@ -1,5 +1,4 @@
 // PROGRAM TO PRINT MULTIPLICATION TABLES USING DO WHILE LOOP
-
 #include<stdio.h>
 int main()
 {
