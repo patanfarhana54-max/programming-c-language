@@ -1,5 +1,4 @@
 //Created a C program that assigns integer prices to notebook_cost (46) and pen_cost (15), adds them into a total variable, and prints the combined amount.
-
 #include<stdio.h>
 int main ()
 {
