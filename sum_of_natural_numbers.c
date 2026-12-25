@@ -1,3 +1,5 @@
+//Created a C program using a for loop to print the first ten natural numbers (1 to 10) and accumulate their total sum (55).
+
 #include<stdio.h>
 int main()
 {
