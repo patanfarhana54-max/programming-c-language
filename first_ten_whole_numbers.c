@@ -1,3 +1,5 @@
+//Created a C program using a for loop to print the first ten whole numbers (0 to 9) while incrementing a counter variable to track and display the total count.
+
 #include<stdio.h>
 int main()
 {
